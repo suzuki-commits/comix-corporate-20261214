@@ -497,4 +497,4 @@ dialog::backdrop{background:#061d38ad;backdrop-filter:blur(5px)}
  .pad{padding-block:35px}
  .people-grid article,.tile,.letter,.news li,.cases details,.service-list details,.company dl>div{break-inside:avoid}
 }
-
+@media(max-width:380px){.share .display{font-size:min(7.65vw,27px)}.share .letter{padding-inline:13px}.topics button{padding-inline:8px}.share .topics{gap:7px}.share #shareText{font-size:14px}.hero .first .hero-lead{text-wrap:pretty}}

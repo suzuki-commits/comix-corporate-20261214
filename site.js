@@ -267,7 +267,9 @@ function recordAction(action, placement, topic = 'general') {
 function refreshBrief() {
   briefText.textContent = briefSelect.selectedOptions[0].dataset.briefText;
   briefStatus.textContent = '';
+  const next = document.querySelector('#contact .contact-links .pill'); if(next) next.href='contact/index.html?service='+briefSelect.value;
 }
+if(briefSelect){
 briefSelect.addEventListener('change', refreshBrief);
 refreshBrief();
 
@@ -288,7 +290,7 @@ document.addEventListener('click', (event) => {
         briefSelect.value = link.dataset.brief;
         refreshBrief();
       }
-      recordAction('contact_start', place, briefSelect.value);
+      recordAction('contact_start', place, briefSelect?.value);
       break;
     case 'https://www.comix.co.jp/contact/':
       recordAction('contact_outbound', 'contact', briefSelect.value);
@@ -315,8 +317,9 @@ document.querySelector('#copyBrief').addEventListener('click', async () => {
   if (ok) recordAction('brief_copy', 'contact', topic);
   briefStatus.textContent = ok ? 'コピーしました。' : '選択した文をコピーしてください。';
 });
+}
 const deviceShare = document.querySelector('#deviceShare');
-if (window.isSecureContext && typeof navigator.share === 'function') {
+if (deviceShare && window.isSecureContext && typeof navigator.share === 'function') {
   deviceShare.hidden = false;
   deviceShare.addEventListener('click', async () => {
     const option = document.querySelector('button[data-topic][aria-pressed=true]');

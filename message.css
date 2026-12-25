@@ -1,0 +1,69 @@
+/* Representative's message and mission */
+.mm-hero .art-ceo-img img{object-position:38% 0}
+.mm-hero .art-encounter img{object-position:74% center}
+.mm-hero .mm-quote,.mm-vision-text{font:600 clamp(19px,2.16vw,34px)/1.86 var(--serif);letter-spacing:.035em;font-feature-settings:"palt" 1;color:var(--ink);margin:clamp(25px,2.6vw,42px) 0 0}
+.mm-quote span,.mm-vision-text span{display:block}
+.mm-mission .mm-quote{font-size:clamp(28px,2.7vw,45px);line-height:1.68}
+.mm-author,.mm-signature{display:flex;align-items:baseline;gap:7px 18px;font-size:14px;color:var(--ink);flex-wrap:wrap;margin-top:32px}
+.mm-author strong,.mm-signature strong{font:600 clamp(23px,1.95vw,32px)/1.44 var(--serif);letter-spacing:.085em}
+.mm-author span{font:normal italic 17px/1.5 Georgia,serif;letter-spacing:.03em;color:var(--sub)}
+.mm-vision,.mm-letter{background:var(--mist)}
+.mm-columns{display:grid;grid-template-columns:31% minmax(0,1fr);gap:10%;align-items:start}
+.mm-profile figure{margin:35px 0 20px}
+.mm-profile img{width:100%;aspect-ratio:1.44;object-fit:cover;object-position:center 23%}
+.mm-profile figcaption{font-size:13px;color:var(--sub);line-height:1.9;margin-top:13px}
+.mm-prose,.mm-origin{line-height:2.2;letter-spacing:.025em}
+.mm-origin{font-size:clamp(15px,1.12vw,18px);max-width:34em;margin-top:23px}
+.mm-origin p+p{margin-top:.72em}
+.mm-prose p+p{margin-top:1.25em}
+.mm-prose h3,.mm-values h3{font:600 clamp(24px,2vw,32px)/1.6 var(--serif);letter-spacing:.045em}
+.mm-prose h3{border-top:1px solid #c9d5dd;padding-top:29px;margin:39px 0 14px}
+.mm-signature{justify-content:flex-end;padding-top:1em}
+.mm-vision-text{margin:0;font-size:clamp(24px,2.56vw,44px)}
+.mm-values ol{list-style:none;margin:clamp(32px,4.6vw,73px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.mm-values li{padding:6px 15px;text-align:center}
+.mm-values li+li{border-left:1px solid var(--line)}
+.mm-values svg{display:block;width:clamp(65px,5.8vw,90px);margin:0 auto 25px;color:var(--navy);stroke:currentColor;stroke-width:1.45;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mm-values .mm-gold{stroke:#ad824f}
+.mm-values li p{margin-top:9px;letter-spacing:.05em;color:var(--sub)}
+.mm-values small{display:block;letter-spacing:.035em;margin-top:2px}
+.mm-related{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 36px;padding-block:clamp(32px,4vw,64px)}
+.mm-values+.mm-related{border-top:1px solid var(--line)}
+@media(max-width:1000px){
+ .mm-hero .art{align-self:stretch;aspect-ratio:auto}
+ .mm-hero .art img{position:absolute;inset:0}
+ .mm-hero .mm-quote{font-size:clamp(18.4px,2.38vw,24px)}
+ .mm-mission .mm-quote{font-size:clamp(26px,3.1vw,32px)}
+ .mm-columns{gap:7%;grid-template-columns:32% minmax(0,1fr)}
+ .mm-values h3{font-size:clamp(19px,2.5vw,25px)}
+}
+@media(max-width:760px){
+ .mm-hero .art{aspect-ratio:1.48;width:100%;height:auto}
+ .mm-hero .mm-quote{font-size:clamp(16px,4.75vw,28px);line-height:1.82}
+ .mm-mission .mm-quote{font-size:clamp(24px,6.55vw,35px)}
+ .mm-author{margin-top:23px;gap:4px 13px}
+ .mm-author span{flex-basis:100%;font-size:15px}
+ .mm-author strong,.mm-signature strong{font-size:23px}
+ .mm-columns{display:flex;flex-direction:column;gap:32px}
+ .mm-profile,.mm-prose,.mm-values h3{width:100%}
+ .mm-profile figure{margin:22px 0 12px}
+ .mm-profile img{height:clamp(190px,55vw,320px);aspect-ratio:auto}
+ .mm-prose,.mm-origin{line-height:2}
+ .mm-vision-text{font-size:clamp(19px,5.12vw,30px)}
+ .mm-values ol{display:block}
+ .mm-values li,.mm-values li+li{display:grid;text-align:left;column-gap:7%;align-items:center;grid-template-columns:20% minmax(0,1fr);border-left:none;border-top:1px solid var(--line);padding:24px 0}
+ .mm-values li p,.mm-values small,.mm-values h3{grid-column:2}
+ .mm-values li p{margin-top:3px;font-size:15px}
+ .mm-values h3{font-size:clamp(21px,5.19vw,25px)}
+ .mm-values svg{width:min(100%,70px);margin:0;grid-row:1 / span 3}
+ .inner-page .mm-values.pad{padding-bottom:20px}
+ .mm-related{align-items:flex-start;flex-direction:column;gap:20px}
+}
+@media(max-width:357px){
+ .mm-vision-text{font-size:5.53vw}
+}
+@media print{
+ .mm-hero,.mm-vision,.mm-values{break-inside:avoid}
+ .mm-prose h3{break-after:avoid}
+ .mm-related{display:none}
+}

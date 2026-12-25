@@ -1,0 +1,66 @@
+/* Corporate notices, legal documents and policy pages */
+.policy-sheet{padding-block:clamp(42px,5vw,86px) var(--chapter);color:var(--body)}
+.policy-heading{padding-bottom:clamp(32px,4.5vw,68px);border-bottom:1px solid var(--line)}
+.inner-page .policy-heading h1.display{font-size:clamp(32px,3.9vw,62px);letter-spacing:.05em;text-wrap:balance}
+.policy-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.95fr);gap:clamp(48px,6.8vw,108px);padding-top:clamp(35px,4.2vw,66px);align-items:start}
+.policy-index{font-size:14px;line-height:1.7;color:var(--navy)}
+.policy-index p{font-size:15px;font-weight:700;letter-spacing:.16em;margin-bottom:12px}
+.policy-index a{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);transition:color .2s}
+.policy-index a:first-child{border-top:1px solid var(--line)}
+.policy-index span{font:17px/1.4 var(--roman);color:var(--copper);flex-shrink:0}
+.policy-index a:hover,.policy-copy a:hover{color:var(--copper)}
+.policy-copy{font-size:var(--reading);line-height:2.05;letter-spacing:.035em;min-width:0}
+.policy-copy p+p,.policy-copy ul+p,.policy-copy p+ul{margin-top:1.25em}
+.policy-copy h2{font-size:clamp(20px,1.75vw,28px);font-weight:700;color:var(--navy);line-height:1.65;margin-bottom:19px;letter-spacing:.04em}
+.policy-copy>h2:not(:first-child){border-top:1px solid var(--line);padding-top:clamp(25px,3vw,42px);margin-top:clamp(34px,4vw,64px)}
+.policy-copy h3{font-size:1.08em;font-weight:700;margin-block:2em .7em}
+.policy-copy ul:not(.pol-dis-list){list-style:disc;padding-left:1.5em}
+.policy-copy li+li{margin-top:.85em}
+.policy-copy li::marker{color:var(--copper)}
+.policy-copy strong{color:var(--navy)}
+.policy-copy a{color:var(--navy);text-decoration:underline;text-underline-offset:.27em;text-decoration-color:#829cad}
+.policy-copy .pol-date,.policy-copy .pol-ai-note{font-size:max(.88em,14px);color:var(--sub)}
+.policy-copy .pol-date+h2{border-top:none;padding-top:0;margin-top:28px}
+.policy-copy .pol-ai-section,.policy-copy .pol-inquiry-box{background:var(--mist);padding:clamp(20px,3vw,42px);margin-top:clamp(34px,4vw,56px);border-left:3px solid #b99159}
+.policy-copy .pol-ai-badge{display:block;color:var(--copper);font-weight:700;font-size:14px;margin-bottom:9px;letter-spacing:.11em}
+.policy-copy .pol-inquiry-heading{font-size:1.03em}
+.policy-copy .pol-sign{text-align:right;font-size:1em;margin-top:2.2em;color:var(--navy)}
+.policy-copy .pol-sign .pol-name{font:600 1.28em/1.62 var(--serif);margin-left:.8em}
+.policy-copy .pol-dis-item{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 22px;border-top:1px solid var(--line);padding-block:24px;margin:0}
+.policy-copy .pol-dis-item:last-child{border-bottom:1px solid var(--line)}
+.policy-copy .pol-dis-term{font-weight:700;color:var(--navy)}
+.policy-copy .pol-dis-item a{display:inline-flex;align-items:center;gap:6px;font-size:.92em}
+.policy-copy .pol-dis-item svg{width:1em}
+.policy-copy table{border-collapse:collapse;width:100%;table-layout:fixed}
+.policy-copy table tr{border-top:1px solid var(--line)}
+.policy-copy table tr:last-child{border-bottom:1px solid var(--line)}
+.policy-copy th,.policy-copy td{vertical-align:top;padding:23px 0;text-align:left}
+.policy-copy th{width:32%;padding-right:1.25em;font-weight:700;color:var(--navy)}
+.policy-return{margin-top:54px;display:flex;justify-content:flex-end}
+.policy-return svg{transform:rotate(-90deg)}
+@media(min-width:981px) and (min-height:960px){
+  .policy-index{position:sticky;top:calc(var(--mast) + 24px)}
+}
+@media(max-width:980px){
+  .policy-layout{grid-template-columns:minmax(0,1fr);gap:44px}
+  .policy-index div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+  .policy-index a:nth-child(2){border-top:1px solid var(--line)}
+}
+@media(max-width:650px){
+  .inner-page .policy-heading h1.display{font-size:clamp(26px,6.9vw,37px);line-height:1.58;letter-spacing:.025em}
+  .policy-index div{display:block}
+  .policy-index a{padding-block:11px}
+  .policy-index a:nth-child(2){border-top:0}
+  .policy-copy{letter-spacing:.025em}
+  .policy-copy table,.policy-copy tbody,.policy-copy tr,.policy-copy th,.policy-copy td{display:block;width:100%}
+  .policy-copy th{padding:19px 0 3px}
+  .policy-copy td{padding:0 0 20px}
+  .policy-copy .pol-only-pc{display:none}
+  .policy-copy .pol-dis-item{display:grid;justify-content:normal;grid-template-columns:minmax(0,1fr);padding-block:17px}
+}
+@media print{
+  .policy-index,.policy-return{display:none}
+  .policy-layout{display:block}
+  .policy-copy h2,.policy-copy h3{break-after:avoid}
+  .policy-copy tr,.policy-copy .pol-dis-item{break-inside:avoid}
+}

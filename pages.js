@@ -51,3 +51,13 @@
   }
 })();
 
+
+/* 選び方・比較への直接リンクもキーボードで利用できます。 */
+(()=>{
+ const target=document.getElementById('selection');
+ const show=()=>{if(target&&location.hash==='#selection'){target.open=true}};
+ show();window.addEventListener('hashchange',show);
+ document.querySelectorAll('[data-open-guide]').forEach(a=>a.addEventListener('click',()=>{if(target)target.open=true}));
+ const change=document.getElementById('all-services');
+ if(change)change.addEventListener('toggle',()=>{if(change.open&&Array.isArray(window.dataLayer))window.dataLayer.push({event:'comix_action',action:'view_service_guide',topic:'services',placement:'directory'})});
+})();
